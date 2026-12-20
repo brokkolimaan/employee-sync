@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+.DS_Store
+~$*
+uploads/*.xlsx
